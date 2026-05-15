@@ -1,0 +1,103 @@
+﻿TEAM #1
+Team name: ARGENTINE
+Team’s points: 35
+Players of TEAM #1 : 
+
+
+Player  Name         Player Number                 Player Points
+***********               ************                        ***********
+1. Lion Messi                1                        16
+2.  Paulo Dybala                 2                              2
+3.  Julian Alvarez           3                         0
+4.  Emiliano Martinez     4                         1
+5. Lisandro Martinez      5                         3
+6. Rodrigo DePaul        6                         4
+7. Angel DiMaria                7                         5
+8. Lautaro Martinez        8                         3
+9. Alexis Mac                9                         0
+10. Enzo Fernandez        10                         0
+11. Christian Romero        11                         1
+The player with the most points on Team #1 ARGENTINE is Lionel Messi
+
+
+TEAM #2
+Team name: BRAZIL
+Team’s points: 41
+Players of TEAM #2 : 
+
+
+Player  Name         Player Number                 Player Points
+
+
+***********               ************                        ***********
+Alex Telles                        1                                 2
+Bremer Juan             2                                 3
+Dani Alves                     3                                 6
+Danilo Mati                     4                                 5
+Eder Militao                    5                                 1
+Marquinhos James      6                                 0
+Thiago Silva                7                                    0
+Antony Silva                8                                    2
+Gabriel Jesus              9                                4
+Gabriel Martinelli         10                                 8
+Neymar martinez         11                                   10
+The player with the most points on Team #2 Brazil is Neymar Martinez
+
+
+
+
+TEAM #3
+Team's name: France
+Team's point: 45
+Players of TEAM #3:
+
+
+Player  Name         Player Number                 Player Points
+
+
+***********               ************                        ***********
+1. Benjamin Lecomte         1                                5
+2. Alban Lafont                 2                                4
+3. Alphonse Reola         3                                 2
+4. Steve Mandanda         4                                 0
+5. Benoit Costil                 5                                 1
+6. Mike Maignan         6                                8
+7. William Saliba         7                                9
+8. Axel Disasi                 8                                3
+9. Ibrahima Konate      9                                    2
+10. 10 Raphael Varane 10                                7
+11. 11 Adil Rami            11                                4
+
+
+The player with the most points on Team #3 France is William Saliba
+
+
+TEAM #4
+Team name: PORTUGAL
+Team's point: 12
+Players of TEAM #4:
+
+
+Player  Name         Player Number                 Player Points
+
+
+***********               ************                        ***********
+1. 1 Diogo Dalot             1                                4
+2. 2 Joao Cancelo             2                                8
+3. 3 Nuno Mendes            3                                 3
+4. 4 Raphael Guerreiro    4                                2
+5. 5 Ruben Dias             5                                1
+6. 6 Andre Silva             6                                5
+7. 7 Cristiano Ronaldo     7                                14
+8. 8 Goncalo Ramos            8                                 8
+9. 9 Joao Felix                     9                                7
+10. 10 Rafael Leao             10                                2
+11. 11 Ricardo Horta             11                                1        
+
+
+The player with the most points on Team #4 PORTUGAL is Cristano Ronaldo
+
+
+The top two teams with the most points are:
+Team #4 PORTUGAL with with 55 points
+Team #1 ARGENTINE with points 35

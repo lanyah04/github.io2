@@ -1,0 +1,154 @@
+﻿TEAM #1
+Team's name: ARGENTINE
+Team's point: 35
+Players of TEAM #1:
+1. Lionel Messi
+Player Number: 1
+Player Points: 16
+2. Paulo Dybala
+Player Number: 2
+Player Points: 2
+3. Julian Alvarez
+Player Number: 3
+Player Points: 0
+4. Emiliano Martinez
+Player Number: 4
+Player Points: 1
+5. Lisandro Martinez
+Player Number: 5
+Player Points: 3
+6. Rodrigo DePaul
+Player Number: 6
+Player Points: 4
+7. Angel DiMaria
+Player Number: 7
+Player Points: 5
+8. Lautaro Martinez
+Player Number: 8
+Player Points: 3
+9. Alexis Mac
+Player Number: 9
+Player Points: 0
+10. Enzo Fernandez
+Player Number: 10
+Player Points: 0
+11. Christian Romero
+Player Number: 11
+Player Points: 1
+The player with the most points on Team #ARGENTINE is Lionel Messi
+
+
+TEAM #2
+Team's name: 11 Neymar Martinez 10
+Team's point: 34
+Players of TEAM #2:
+1. Benjamin Lecomte
+Player Number: 1
+Player Points: 5
+2. Alban Lafont
+Player Number: 2
+Player Points: 4
+3. Alphonse reola
+Player Number: 3
+Player Points: 2
+4. Steve Mandanda
+Player Number: 4
+Player Points: 0
+5. Benoit Costil
+Player Number: 5
+Player Points: 1
+6. Mike Maignan
+Player Number: 6
+Player Points: 8
+7. William Saliba
+Player Number: 7
+Player Points: 9
+8. Axel Disasi
+Player Number: 8
+Player Points: 3
+9. Ibrahima Konate
+Player Number: 9
+Player Points: 2
+The player with the most points on Team #11 Neymar Martinez 10 is William Saliba
+
+
+TEAM #3
+Team's name: 
+Team's point: 31
+Players of TEAM #3:
+1. Alex Telles
+Player Number: 1
+Player Points: 2
+2. Bremer Juan
+Player Number: 2
+Player Points: 3
+3. Dani Alves
+Player Number: 3
+Player Points: 6
+4. Danilo Mati
+Player Number: 4
+Player Points: 5
+5. Eder Militao
+Player Number: 5
+Player Points: 1
+6. Marquinhos James
+Player Number: 6
+Player Points: 0
+7. Thiago Silva
+Player Number: 7
+Player Points: 0
+8. Antony Silva
+Player Number: 8
+Player Points: 2
+9. Gabriel Jesus
+Player Number: 9
+Player Points: 4
+10. Gabriel Martinelli
+Player Number: 10
+Player Points: 8
+The player with the most points on Team # is Gabriel Martinelli
+
+
+TEAM #4
+Team's name: 9 Joao Felix 7
+Team's point: 12
+Players of TEAM #4:
+1. Rafael Leao
+Player Number: 10
+Player Points: 2
+2. Ricardo Horta
+Player Number: 11
+Player Points: 1
+3. Ricardo Horta
+Player Number: 11
+Player Points: 1
+4. Ricardo Horta
+Player Number: 11
+Player Points: 1
+5. Ricardo Horta
+Player Number: 11
+Player Points: 1
+6. Ricardo Horta
+Player Number: 11
+Player Points: 1
+7. Ricardo Horta
+Player Number: 11
+Player Points: 1
+8. Ricardo Horta
+Player Number: 11
+Player Points: 1
+9. Ricardo Horta
+Player Number: 11
+Player Points: 1
+10. Ricardo Horta
+Player Number: 11
+Player Points: 1
+11. Ricardo Horta
+Player Number: 11
+Player Points: 1
+The player with the most points on Team #9 Joao Felix 7 is Rafael Leao
+
+
+The top two teams with the most points are:
+Team #10 Raphael Varane 7 with points 49
+Team #ARGENTINE with points 35
